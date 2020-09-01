@@ -1,7 +1,10 @@
 ## 针对一般用户
 
 * [快速开始](https://github.com/xinxin8816/gfriends/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-* [Gfriends Inputer 进阶说明](https://github.com/xinxin8816/gfriends/wiki/Gfriends-Inputer-%E8%BF%9B%E9%98%B6%E8%AF%B4%E6%98%8E)
+   * [Emby / Jellyfin](https://github.com/xinxin8816/gfriends/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#emby--jellyfin)
+   * [Plex](https://github.com/xinxin8816/gfriends/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B#plex)
+* [进阶说明](https://github.com/xinxin8816/gfriends/wiki/Gfriends-Inputer-%E8%BF%9B%E9%98%B6%E8%AF%B4%E6%98%8E)
+   * [导入本地头像图片到 Emby / Jellyfin](https://github.com/xinxin8816/gfriends/wiki/Gfriends-Inputer-%E8%BF%9B%E9%98%B6%E8%AF%B4%E6%98%8E#%E5%AF%BC%E5%85%A5%E6%9C%AC%E5%9C%B0%E5%A4%B4%E5%83%8F%E5%9B%BE%E7%89%87%E5%88%B0-emby--jellyfin)
 
 ## 针对开发者和贡献者
 
